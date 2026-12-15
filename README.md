@@ -23,5 +23,5 @@ python -m venv .venv; .\.venv\Scripts\Activate.ps1
 ```powershell
 pip install -e ".[dev]"
 ```
-##[How to execute testing]
+## [How to execute testing] ##
 * TBD
