@@ -1,13 +1,13 @@
-# sdet-portfolio##
-##[Project Description]
+# sdet-portfolio
+## [Project Description] ##
 * This repo is for self-taught automation testing by zackchin.
 
-##[Environment]##
+## [Environment] ##
 * Python >= 3.13
 * Owner was using 2.53, but any recent version would be fine.
 * The commands below were running on Windows Powershell.
 
-##[How to start]##
+## [How to start] ##
 1. Clone the project.
 ``` powershell
 git clone https://github.com/jindidi0704/sdet-portfolio.git
